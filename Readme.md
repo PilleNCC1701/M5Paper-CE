@@ -13,8 +13,6 @@ A Windows CE / classic PDA-inspired firmware for the **M5Stack M5Paper v1** (E-I
 
 ## Roadmap / To-Do
 - [ ] **Games:** Simple built-in e-ink friendly games
-- [ ] **Bluetooth Keyboard Support:** Pair and use external Bluetooth keyboards (e.g., Rii mini keyboards)
-- [ ] **Touchpad / Cursor Support:** On-screen mouse cursor optimized for e-ink partial refreshes (for keyboards with built-in touchpads like the Rii mini)
 - [ ] **Multi-Language Support:** Selectable system languages (German, English, Spanish)
 
 ## Hardware
